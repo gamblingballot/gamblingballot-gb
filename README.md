@@ -2,7 +2,7 @@
 
 30 betting sites and online casinos checked against the UK Gambling Commission register and rated by players. No affiliate links, no paid places. 18+ only.
 
-**[Website](https://rankup-webdev.github.io/gamblingballot-gb/)** · **[Open the app](https://gamblingballot-gb.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Gambling Commission (UKGC)](https://www.gamblingcommission.gov.uk/public-register/businesses)
+**[Website](https://rankup-webdev.github.io/gamblingballot-gb/)** · **[Open the app](https://gamblingballot-gb.pages.dev/?src=readme)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp=readme)** · [Gambling Commission (UKGC)](https://www.gamblingcommission.gov.uk/public-register/businesses)
 
 > Gambling is paid entertainment, and over time the operator wins. Set a limit first, never chase losses, never borrow to play. 18+ only. If gambling stops being fun, free and confidential help is available: [National Gambling Helpline (GamCare)](https://www.gamcare.org.uk/) (0808 8020 133)
 
@@ -52,7 +52,7 @@ No. Places depend only on votes, and the project has no affiliate deals.
 
 ### Do you store my Telegram details?
 
-No. With a vote we store a code made from your Telegram ID. We do not store the ID itself, your name or your IP address.
+No. With a vote or a brand request we store a code made from your Telegram ID. We do not store the ID itself, your name or your IP address.
 
 ## The same project in other countries
 
