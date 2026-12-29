@@ -28,6 +28,12 @@ GAMSTOP is the free national self-exclusion scheme. One registration blocks you 
 
 The National Gambling Helpline, run by GamCare, is free and confidential on 0808 8020 133.
 
+## 30 licensed brands in the registry
+
+32Red · 888casino · 888sport · bet365 · Betfair · Betfred · BetMGM · BetVictor · Betway · BoyleSports · Casumo · Coral · Grosvenor Casinos · Jackpotjoy · kwiff · Ladbrokes · LeoVegas · LiveScore Bet · Midnite · Mr Vegas · NetBet · Paddy Power · PlayOJO · QuinnBet · Sky Bet · Sky Vegas · Spreadex · Unibet · Videoslots · William Hill
+
+Source: Gambling Commission (UKGC), checked on 27 December 2026. The order is alphabetical, and a place on the list is not a recommendation. This is a selection, not the whole register.
+
 ## How the player rating works
 
 The app deals the brands as a deck of cards and asks one question about each: would you recommend it? Swipe right for yes, left for no, and down if you have never played there. A brand you have not played with is left out of the count, so nobody has to guess. The website shows the current top ten, read live from the app.
